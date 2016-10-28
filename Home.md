@@ -59,7 +59,7 @@ Welcome to the ICRAI_workshop wiki!
 
   1. Launch 2D Navigation stack:
 
-    ``` roslaunch tutorial navigation.launch map_file:=$(rospack find tutorial)/maps/cropped.yaml ```
+    ```roslaunch tutorial navigation.launch map_file:=$(rospack find tutorial)/maps/cropped.yaml```
 
   1. Launch RVIZ:
 
