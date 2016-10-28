@@ -1,6 +1,6 @@
 Welcome to the ICRAI_workshop wiki!
 
-## 1. Some Previous Steps
+## 1. Installing ROS and STRANDS packages
 
 1. Enable the LCAS package repositories:
   1. Add the LCAS public key to verify packages: 
