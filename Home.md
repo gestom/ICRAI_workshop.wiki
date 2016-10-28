@@ -19,6 +19,38 @@ Welcome to the ICRAI_workshop wiki!
 
      * ```sudo apt-get install ros-indigo-strands-desktop```
 
+## 2. Set-Up catkin workspace
+
+  1. Create workspace directory:
+
+     ```mkdir -p ~/icrai_ws/src```
+
+  1. Move into it and init workspace:
+
+     * ```cd ~/icrai_ws/src```
+     * ```catkin_init_workspace```
+
+  1. Clone working repository:
+
+    * ```cd ~/icrai_ws/src```
+    * ```git clone https://github.com/gestom/ICRAI_workshop.git```
+
+  1. Compile your workspace:
+
+     * ```cd ~/icrai_ws```
+     * ```catkin_make```
+
+  1. Add your workspace to your `bashrc` file:
+
+    * Open `bashrc` file with an editor e.g. gedit:
+      * ```gedit ~/.bashrc```
+    * Add the following lines at the end of it:
+      * ```
+           source /opt/ros/indigo/setup.bash
+
+           source ~/icrai_ws/devel/setup.bash
+        ```
+
 ## 2. Launch Simulation
 
   1. Launch Simulation:
