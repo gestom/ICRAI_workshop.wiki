@@ -87,6 +87,8 @@ Welcome to the ICRAI_workshop wiki!
 
 ## 5. Navigate using Topological Navigation:
 
+  1. Launch Topological Navigation:
+    * ```roslaunch tutorial topological_navigation.launch```
   1. Using Rviz:
     1. In Rviz add an **interactive marker** display on the left menu.
     1. On the drop-down menu of this display choose `/go_to_node/update`
