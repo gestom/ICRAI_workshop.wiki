@@ -67,36 +67,31 @@ Welcome to the ICRAI_workshop wiki!
 
 
 
-## 2. Create 2D Map
+## 4. Setup topological navigation
 
-  1. run gmapping after all steps in 2:
+  1. Create and Run Mongodb:
+    1. Create a directory for your database to be stored e.g.:
+      * ```mkdir ~/icrai_mongo```
+    1. Launch MongoDB giving it the absolute path to the directory you just created e.g.:
+      * ```roslaunch mongodb_store mongodb_store.launch db_path:=/home/<your_user_name>/icrai_mongo```
+      * *NOTE*: Don't forget to replace <your_user_name> with your actual user name.
 
-    ``` rosrun gmapping slam_gmapping ```
+  1. Load topological map on the mongoDB:
+    * Whilst MongoDB is running (see previous step) run:
 
+      ```rosrun topological_utils load_yaml_map.py $(rospack find tutorial)/maps/icrai_top.tpl```
 
-## 2. Navigate using Move_base:
+    * *NOTE*: Don't do this more than once, if you need to reinsert the original map, delete the map from the db and repeat instruction on previous bulletpoint. To delete the map from the mongoDB run:
 
-  1. simple version:
+      ```rosrun topological_utils rm_map_from_db.py icrai```
 
-    ``` roslaunch turtlebot_navigation amcl_demo.launch map_file:=/my_2dmap.yaml ```
+## 2. Navigate using Topological Navigation:
 
-  1. check link:
-    ``` http://wiki.ros.org/turtlebot_navigation/Tutorials/Autonomously%20navigate%20in%20a%20known%20map ```
+  1. Using Rviz:
+    1. In Rviz add an **interactive marker** display on the left menu.
+    1. On the drop-down menu of this display choose `/go_to_node/update`
+    1. Press the green markers of where you want to navigate to.
+    1. *NOTE*: for visualising the topological map you can add a *marker array* display and select `topological_map_markers` on the `marker topic` field.
 
-## 2. Create Topological Map
-
-TOM check this also needs to be running https://github.com/LCAS/Rusty/blob/indigo-devel/rusty_simulation/scripts/robot_pose_publisher.py
-
-  1. Launch MongoDB:
-
-    ``` roslaunch mongodb_store mongodb_store.launch db_path:=/path/to/mongodb ```
-
-  1. Launch Topological Navigation:
-
-    ``` roslaunch topological_navigation topological_navigation_empty_map.launch map:=Name_of_your_map ```
-
-  1. Launch RVIz:
-
-  1. Add Interactive markers to edit your map
-
-
+  1. From the command line:
+    ```rosrun topological_navigation nav_client.py <your waypoint>```
