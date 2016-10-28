@@ -85,7 +85,7 @@ Welcome to the ICRAI_workshop wiki!
 
       ```rosrun topological_utils rm_map_from_db.py icrai```
 
-## 2. Navigate using Topological Navigation:
+## 5. Navigate using Topological Navigation:
 
   1. Using Rviz:
     1. In Rviz add an **interactive marker** display on the left menu.
