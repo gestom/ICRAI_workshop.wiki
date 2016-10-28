@@ -51,19 +51,19 @@ Welcome to the ICRAI_workshop wiki!
            source ~/icrai_ws/devel/setup.bash
         ```
 
-## 2. Launch Simulation
+## 3. Launch Simulation
 
-  1. Launch Simulation:
+  1. To launch simulation run:
 
     ```roslaunch turtlebot_gazebo turtlebot_world.launch world_file:=$(rospack find tutorial)/worlds/apartment.sdf ```
+
+  1. Launch 2D Navigation stack:
+
+    ``` roslaunch tutorial navigation.launch map_file:=$(rospack find tutorial)/maps/cropped.yaml ```
 
   1. Launch RVIZ:
 
     ``` rosrun rviz rviz ```
-
-  1. Keyboard teleop:
-
-    ``` roslaunch kobuki_keyop keyop.launch ```
 
 
 
