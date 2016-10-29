@@ -1,7 +1,7 @@
 ### Modify a publisher
 
 Check the tutorial on ROS publishers here:
-	(Writing a simple publisher)[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)]
+	[Writing a simple publisher](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B))
     ``` ```
     ```roslaunch turtlebot_gazebo turtlebot_world.launch world_file:=$(rospack find tutorial)/worlds/apartment.sdf ```
 
