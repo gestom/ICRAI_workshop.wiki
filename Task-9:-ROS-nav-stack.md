@@ -1,0 +1,1 @@
+E9: Run the ROS nav/ stack and demonstrate that the action client from point (8) can use move base instead of the previous moveto.cpp server from point (7). It will get better, but since the robot will still not navigate reliably, we introduce the STRANDS topological navigation framework.
