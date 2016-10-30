@@ -1,12 +1,21 @@
-### Modify a publisher
+### Modify a simple publisher
 
-Check the tutorial on ROS publishers here:
-	(Writing a simple publisher)[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)]
-    ``` ```
-    ```roslaunch turtlebot_gazebo turtlebot_world.launch world_file:=$(rospack find tutorial)/worlds/apartment.sdf ```
+1. Check the tutorial on ROS publishers here:
+	```(Writing a simple publisher)[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)]```
 
+1. Goto the the environment that you created:
 
-Open the file Compile an example publisher (talker.cpp) and customize it to send
-arbitrary messages. At this point, I will run a subscriber on the
-presentation machine and the participants will be able to send messages
-there.
+	```cd ~/icrai_ws```
+
+1. Open the file:
+
+	```src/workshop/srctalker.cpp```
+
+1. Modify the node to send arbitrary messages and compile
+
+	```catkin_make```  
+
+1. Once working, set the <i>ROS_MASTER_URI</i> so that your publisher sends messages to another PC and send the messages:
+
+	```export ROS_MASTER_URI xx.xx.xx.xx```  
+	```rosrun tutorial tutorial_talker xxx```  
