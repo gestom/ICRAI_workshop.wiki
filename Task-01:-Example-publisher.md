@@ -23,4 +23,5 @@
 1. Once working, set the <i>ROS_MASTER_URI</i> so that your publisher sends messages to another PC and send the messages:
 
 	<b>export ROS_MASTER_URI xx.xx.xx.xx</b>
+
 	<b>rosrun tutorial tutorial_talker xxx</b>
