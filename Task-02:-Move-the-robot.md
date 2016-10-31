@@ -1,6 +1,6 @@
 ### Use a publisher to tell the robot how to move:
 
-1. Run a gazebo simulator, wait until the model of the apartment and with the robot appears:
+1. Run a <i>gazebo</i> simulator, wait until the model of the apartment and the robot appears:
     ```roslaunch turtlebot_gazebo turtlebot_world.launch world_file:=$(rospack find tutorial)/worlds/apartment.sdf```
 
 1. Open the file:
