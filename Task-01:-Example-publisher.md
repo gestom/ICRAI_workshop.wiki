@@ -12,9 +12,11 @@
 
 	```src/workshop/src/talker.cpp```
 
+
 1. Modify the node to send arbitrary messages and compile
 
 	```catkin_make```  
+
 
 1. Once working, set the <i>ROS_MASTER_URI</i> so that your publisher sends messages to another PC and send the messages:
 
