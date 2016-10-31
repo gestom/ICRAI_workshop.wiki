@@ -2,7 +2,7 @@
 
 1. Check the tutorial on ROS publishers here:
 
-	(Writing a simple publisher)[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)]
+	[Writing a simple publisher](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B))
 
 1. Goto the the environment that you created:
 
