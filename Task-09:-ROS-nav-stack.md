@@ -1,1 +1,14 @@
-E9: Run the ROS nav/ stack and demonstrate that the action client from point (8) can use move base instead of the previous moveto.cpp server from point (7). It will get better, but since the robot will still not navigate reliably, we introduce the STRANDS topological navigation framework.
+###Familiarise yourself with the ROS navigation stack
+
+1. Re-launch simulation:
+    ```roslaunch turtlebot_gazebo turtlebot_world.launch world_file:=$(rospack find tutorial)/worlds/apartment.sdf```
+
+1. Launch the navigation stack:
+    ```roslaunch tutorial navigation.launch map_file:=$(rospack find tutorial)/maps/cropped.yaml```
+
+1. Launch RVIZ visualisation tool:
+    ```rosrun rviz rviz ```
+
+1. Find out the structure of the move_base action and adjust your patrolling action client to use ROS <i>move_base</i> instead of the previously implemented <i>moveto</i> server.
+
+1. Let the robot patrol for a while.
