@@ -7,20 +7,20 @@
 
 1. Goto the the environment that you created:
 
-	```cd ~/icrai_ws```
+	<b>cd ~/icrai_ws</b>
 
 
 1. Open the file:
 
-	```src/workshop/src/talker.cpp```
+	<b>src/workshop/src/talker.cpp</b>
 
 
 1. Modify the node to send arbitrary messages and compile
 
-	```catkin_make```  
+	<b>catkin_make</b>
 
 
 1. Once working, set the <i>ROS_MASTER_URI</i> so that your publisher sends messages to another PC and send the messages:
 
-	```export ROS_MASTER_URI xx.xx.xx.xx```  
-	```rosrun tutorial tutorial_talker xxx```  
+	<b>export ROS_MASTER_URI xx.xx.xx.xx</b>
+	<b>rosrun tutorial tutorial_talker xxx</b>
