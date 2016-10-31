@@ -1,13 +1,13 @@
 ### Create another action server that looks for an object in the robots vicinity:
    
 1. open the file:
-	```src/workshop/src/spot_server.cpp```
+	<b>src/workshop/src/spot_server.cpp</b>
 
 1. once compiled, run both nodes:
-	```rosrun tutorial tutorial_spot_server```  
+	<b>rosrun tutorial tutorial_spot_server</b>
 
 1. run a graphical action client:
-	```rosrun actionlib axclient.py /search```  
+	<b>rosrun actionlib axclient.py /search</b>
 
 1. and test your server by commanding it from the graphical client.
 
